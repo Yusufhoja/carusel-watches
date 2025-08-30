@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch Carousel</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      transition: background 0.7s ease;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+
+    .navbar .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 150px;
+    }
+  .text  h1{
+        font-family: Sofia Sans;
+font-weight: 900;
+font-style: Black;
+
+leading-trim: NONE;
+line-height: 137%;
+letter-spacing: -1%;
+color: white;
+
+    }
+
+    .navbar ul li {
+      cursor: pointer;
+    }
+
+    .navbar .btn {
+      padding: 8px 18px;
+      border-radius: 20px;
+      border: none;
+      background: black;
+      color: white;
+      cursor: pointer;
+    }
+
+    .carousel {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 80vh;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slide {
+      min-width: 100%;
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 50px;
+    }
+
+    .slide.active {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+    }
+
+    .text {
+      max-width: 45%;
+    }
+
+    .text h1 {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    .text h2 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .text p {
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .text .price {
+      font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 50px;
+leading-trim: NONE;
+line-height: 137%;
+letter-spacing: -1%;
+color: white;
+
+    }
+
+    .watch {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .watch img {
+      max-width: 300px;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 28px;
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+      border-radius: 50%;
+    }
+
+    .arrow.left {
+      left: -50px; /* Rasimning chap yonida */
+    }
+
+    .arrow.right {
+      right: -50px; /* Rasimning o‘ng yonida */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo"><img src="./Logo (3).png" alt=""></div>
+    <ul>
+      <li>Shop</li>
+      <li>Brands</li>
+      <li>Contact Us</li>
+      <button class="btn">Sign Up</button>
+    </ul>
+    
+  </div>
+
+  <div class="carousel">
+    <div class="slide active">
+      <div class="text">
+        <h1 style="font-size: 60px;">Exquisite Watches</h1>
+        <h2 style="color: white; font-size: 40px;">Choose Luxury, <span style="color: black;"> Choose Us </span></h2>
+        <p style="width: 413px;">Discover the Perfect Watch for Every Occasion and Elevate Your Style with Timeless Elegance and Precision Craftsmanship - watch</p>
+        <div class="price">$430.00</div>
+        <img src="./Frame 6.png" alt="">
+      </div>
+      <div class="watch">
+        <button class="arrow left" onclick="prevSlide()">❮</button>
+        <img src="./Watches.png" alt="watch1">
+        <button class="arrow right" onclick="nextSlide()">❯</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="text">
+        <h1 style="font-size: 60px;">Exquisite Watches</h1>
+        <h2 style="color: white; font-size: 40px;">Choose Luxury, <span style="color: black;"> Choose Us </span></h2>
+        <p style="width: 413px;">Discover the perfect watch for every occasion and elevate your style with timeless elegance and precision craftsmanship.</p>
+        <div class="price">$430.00</div>
+        <img src="./Frame 6.png" alt="">
+      </div>
+      <div class="watch">
+        <button class="arrow left" onclick="prevSlide()">❮</button>
+        <img src="./Watches (1).png" alt="watch2">
+        <button class="arrow right" onclick="nextSlide()">❯</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="text">
+        <h1 style="font-size: 60px;">Exquisite Watches</h1>
+        <h2 style="color: white; font-size: 40px;">Choose Luxury, <span style="color: black;"> Choose Us </span></h2>
+        <p style="width: 413px;" >Discover the perfect watch for every occasion and elevate your style with timeless elegance and precision craftsmanship.</p>
+        <div class="price">$430.00</div>
+        <img src="./Frame 6.png" alt="">
+      </div>
+      <div class="watch">
+        <button class="arrow left" onclick="prevSlide()">❮</button>
+        <img src="./Watches (2).png" alt="watch3">
+        <button class="arrow right" onclick="nextSlide()">❯</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="text">
+        <h1 style="font-size: 60px;">Exquisite Watches</h1>
+        <h2 style="color: white; font-size: 40px;">Choose Luxury, <span style="color: black;"> Choose Us </span></h2>
+        <p style="width: 413px;">Discover the perfect watch for every occasion and elevate your style with timeless elegance and precision craftsmanship.</p>
+        <div class="price">$430.00</div>
+        <img src="./Frame 6.png" alt="">
+      </div>
+      <div class="watch">
+        <button class="arrow left" onclick="prevSlide()">❮</button>
+        <img src="./Watches (3).png" alt="watch4">
+        <button class="arrow right" onclick="nextSlide()">❯</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    const body = document.body;
+
+    const backgrounds = [
+      "linear-gradient(105.54deg, #F4A764 -2.93%, #FFDEC2 72.14%)",
+      "linear-gradient(105.54deg, #ADB0B0 -2.93%, #E1E1E1 72.14%)",
+      "linear-gradient(105.54deg, #30A357 -2.93%, #75E39A 72.14%)",
+      "linear-gradient(105.54deg, #F24F4F -2.93%, #FFA895 72.14%)"
+    ];
+
+    let current = 0;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove('active');
+        if (i === index) {
+          slide.classList.add('active');
+        }
+      });
+      body.style.background = backgrounds[index];
+    }
+
+    function nextSlide() {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    }
+
+    function prevSlide() {
+      current = (current - 1 + slides.length) % slides.length;
+      showSlide(current);
+    }
+
+    // Initial background
+    body.style.background = backgrounds[current];
+  </script>
+
+</body>
+</html>
